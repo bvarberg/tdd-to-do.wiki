@@ -1,5 +1,3 @@
-# Job stories
-
 > **When** [user's work/life context], **I want to** [motivation], **so that** [outcome/benefit]
 
 ### Create the first task
